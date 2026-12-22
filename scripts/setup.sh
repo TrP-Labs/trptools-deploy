@@ -60,7 +60,6 @@ else
             write_env "$name" "${!name}"
         done
         write_env ENCRYPTION_KEY "$(openssl rand -base64 32)"
-        write_env POSTGRES_PASSWORD "$(openssl rand -hex 24)"
         write_env BOT_SERVICE_TOKEN "$(openssl rand -hex 32)"
         printf 'TAG=latest\nDISCORD_APP_ID=\nDISCORD_CLIENT_SECRET=\nDISCORD_BOT_TOKEN=\n'
         printf 'BOT_WORKER_URL=\nBOT_WORKER_SYNC_TOKEN=\n'
